@@ -1,0 +1,13 @@
+{
+  "itemGroup.thebestmodever": "Example Mod Tab",
+  "block.thebestmodever.example_block": "Example Block",
+  "item.thebestmodever.example_item": "Example Item",
+
+  "thebestmodever.configuration.title": "The Best Mod Ever Configs",
+  "thebestmodever.configuration.section.thebestmodever.common.toml": "The Best Mod Ever Configs",
+  "thebestmodever.configuration.section.thebestmodever.common.toml.title": "The Best Mod Ever Configs",
+  "thebestmodever.configuration.items": "Item List",
+  "thebestmodever.configuration.logDirtBlock": "Log Dirt Block",
+  "thebestmodever.configuration.magicNumberIntroduction": "Magic Number Text",
+  "thebestmodever.configuration.magicNumber": "Magic Number"
+}
